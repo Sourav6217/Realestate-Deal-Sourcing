@@ -1,0 +1,2 @@
+address,city,state,zip,price,beds,baths,sqft,year_built,property_type,days_on_market,listing_type,listing_agent,agent_email,agent_phone,mls_number,url,description
+111 East Ave,Baltimore,MD,21224,100000,3,2,1344,1900,Townhouse,49,Standard,Jane Doe,jane@example.com,(410) 555-0101,MDBA2235330,https://example.com/listing,Investor special sold as-is
