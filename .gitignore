@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+data/agent_history.db
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
